@@ -20,3 +20,7 @@ dev_dependencies:
 flutter:
   uses-material-design: true
 
+  assets:
+    - assets/moods/happy.png
+    - assets/moods/sad.png
+    - assets/moods/excited.png
