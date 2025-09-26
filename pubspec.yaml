@@ -24,3 +24,4 @@ flutter:
     - assets/moods/happy.png
     - assets/moods/sad.png
     - assets/moods/excited.png
+    - assets/moods/current.png
